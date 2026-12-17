@@ -16,6 +16,7 @@ Este repositório é destinado a desenvolvedores que desejam estudar, melhorar o
 
 Este projeto é de código aberto. Você pode usá-lo livremente como base para seus próprios mods, modificá-lo e redistribuí-lo — **desde que mantenha os créditos aos autores originais**.
 
+- **Versões 1.0 a 1.1:** SurtzyX
 - **Versões 2.0 a 2.1:** SurtzyX, bekasuyy
 - **Versões 3.0 a 4.0:** SurtzyX
 
@@ -42,5 +43,19 @@ Versões disponíveis: de 2.0 a 4.0
 - 4.0 Final
 
 > Cada versão possui seu próprio changelog dentro do mod.
+
+## Demonstrações
+
+**Versão 2.0:**
+https://youtu.be/GoXJnqdZbUA
+
+**Versão 4.0:**
+https://youtu.be/qhmXte-TaHs
+
+### Versões anteriores a 2.0
+
+**1.1:** https://youtu.be/Hcqs077JU4Y
+
+**1.0:** https://youtu.be/IIdhtsx_IJY
 
 Requer MonetLoader 3.6.0-os+ e SA-MP 0.3.7
